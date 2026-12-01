@@ -10,6 +10,7 @@ Every MeeTube release, newest first.<br>
 
 | Version | Released | Highlights |
 | :-- | :-- | :-- |
+| [**1.0.0** Pani](#100-pani) | 2026-12-02 | PaniTube launch |
 | [**3.6.8** Siuu](#368-siuu) | 2026-12-01 | Your buttons |
 | [**3.6.5** Vega](#365-vega) | 2026-11-30 | Ask |
 | [**3.6.4** Swag](#364-swag) | 2026-11-27 | Coolest |
@@ -55,6 +56,12 @@ Every MeeTube release, newest first.<br>
 | [**1.5.0**](#150) | 2026-10-07 | Shorts |
 | [**1.0.0**](#100) | 2026-10-07 | Floating Glass |
 
+
+## 1.0.0 Pani
+
+- **PaniTube is here:** MeeTube 3.6.8, renamed and rebranded as PaniTube 1.0.0, with the red YouTube-style play-button launcher icon.
+- **Updates without uninstall:** every build is signed with the same PaniTube release key and a rising version code, so new APKs install over the old one.
+- **Open source:** full source, SEO/AEO README and GitHub Actions builds at github.com/himadrijunior/panitube.
 
 ## 3.6.8 Siuu
 

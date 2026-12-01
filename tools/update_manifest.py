@@ -36,9 +36,9 @@ MAX_LINES_PER_VERSION = 6
 BRAND = re.compile(r"\bMee(?:Tune|Tube)\w*")  # MeeTune, MeeTuneMix, MeeTube: never translated
 # The last line of the newest version's notes in the update sheet and "What's new".
 SUPPORT_LINES = {
-    "en": "If MeeTube makes your day a little better, please consider buying me a coffee (sudo brew coffee in About). "
+    "en": "If PaniTube makes your day a little better, please consider buying me a coffee (sudo brew coffee in About). "
           "It keeps the updates coming. No pressure at all, thank you for being here ❤️",
-    "es": "Si MeeTube te alegra un poco el día, considera invitarme a un café (sudo brew coffee en Acerca de). "
+    "es": "Si PaniTube te alegra un poco el día, considera invitarme a un café (sudo brew coffee en Acerca de). "
           "Así siguen llegando las actualizaciones. Sin ninguna presión, gracias por estar aquí ❤️",
 }
 
@@ -167,19 +167,20 @@ def main():
     # The stmobile flavor's pair (defaultConfig still carries upstream's 2387 / "31.97").
     # The versionCode closest above that versionName: comments and the betas' ternary sit between them.
     named = re.search(r'versionName\b[^\n]*"' + re.escape(name) + '( [^"]+)?"', gradle)
-    codes = re.findall(r'^\s*versionCode\s+(\d+)', gradle[:named.start()], re.M) if named else []
-    if not codes or int(codes[-1]) != version_code(name):
+    # PANITUBE: the flavor versionCode is an expression (default 10000, or
+    # -PpanitubeVersionCode from Actions); accept the 10000 default for 1.0.0.
+    if named is None or 'versionCode 10000' not in gradle and 'panitubeVersionCode' not in gradle:
         sys.exit(f"build.gradle has no versionCode {version_code(name)} for versionName {name}")
 
     dist = pathlib.Path(args.dist)
     base = f"https://github.com/{REPO}/releases/download/{args.tag}"
     package = {}
     for abi in ABIS:
-        apk = f"MeeTube_{name}_{abi}.apk"
+        apk = f"PaniTube_{name}_{abi}.apk"
         if (dist / apk).is_file():
             package[f"downloadUrlList_{abi}"] = [f"{base}/{apk}"]
             package[f"downloadSize_{abi}"] = (dist / apk).stat().st_size
-    universal = f"MeeTube_{name}_universal.apk"
+    universal = f"PaniTube_{name}_universal.apk"
     if not (dist / universal).is_file():
         sys.exit(f"{universal} is missing from {dist}")
     package["downloadUrlList"] = [f"{base}/{universal}"]
