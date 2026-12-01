@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MEETUBE(app icon): solid YouTube-red (#FF0000) background for the default
+     icon only. The foreground (ic_launcher_default) is the red play-button
+     shape, so background + foreground read as one full-bleed red tile with
+     a white play triangle - the real YouTube app icon. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FF0000" />
+</shape>
