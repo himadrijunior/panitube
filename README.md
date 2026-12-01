@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/panitube/icon.png" width="112" alt="PaniTube logo — a red YouTube-style play button app icon"></p>
+<p align="center"><img src=".github/assets/panitube/logo.png" width="220" alt="PaniTube logo — YouTube's red play button"></p>
 
 <h1 align="center">PaniTube</h1>
 
