@@ -20,6 +20,92 @@ PaniTube is a fork of [MeeTube](https://github.com/yashoncode/meetube), itself b
 - **Latest release:** [github.com/himadrijunior/panitube/releases/latest](https://github.com/himadrijunior/panitube/releases/latest)
 - **Latest build (GitHub Actions):** push to `main` builds a debug APK automatically — see the [Actions tab](https://github.com/himadrijunior/panitube/actions) and download the `PaniTube-APK` artifact.
 - **Most phones:** pick the `arm64-v8a` APK. **Older / 32-bit phones:** `armeabi-v7a`. **Not sure:** the `universal` APK works on all of them.
+- **Updating:** every PaniTube APK is signed with the same release key and a rising version code, so a new APK installs over the old one — you never have to delete the app to update it.
+
+<p align="center"><img src=".github/assets/meetube/showcase.webp" width="100%" alt="PaniTube in seven cards: Watch (no ads, real dislikes), Synced lyrics (every line, right on time), Home (videos play as you scroll), Channels (posts, Shorts and live chat), YouTube mode (the look you know), Equalizer (tune how it sounds) and Offline (4K, smart and auto downloads)"></p>
+
+<p align="center"><a href="https://github.com/himadrijunior/panitube/releases/latest"><b>⬇ Download the latest PaniTube</b></a></p>
+
+## PaniTube, in detail
+
+<table>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/screens/meetune_home_new.jpg" alt="MeeTune, PaniTube's music side"></td>
+<td width="25%"><img src=".github/assets/meetube/screens/meetune_player.jpg" alt="MeeTune's player with synced lyrics"></td>
+<td width="50%">
+
+### MeeTune, your music side (beta)
+One app for YouTube videos **and** YouTube Music. Tap the logo on Home and PaniTube turns into a music app; tap it again to go back.
+
+- 🎤 **AI Karaoke (beta):** removes the vocals from any song right on your phone, so you can sing along. Nothing is uploaded.
+- 🎧 **MeeTuneMix:** songs flow into each other like a DJ set, with no volume jumps or cut vocals.
+- **Your music:** YouTube Music's Home, Explore, Library and Search, with albums, artists, playlists, moods and your liked songs.
+- **A real music player:** synced lyrics, a moving cover, the song's format on a glass pill, and a radio that keeps the songs coming.
+- **Sound that surrounds you:** spatial sound, headphone correction, Dolby, and crossfade between songs.
+- 🚗 **Android Auto:** MeeTune in your car with Home, Made for you, Recents and Library, voice search and lyrics.
+
+</td>
+</tr>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/screens/home.jpg" alt="Home with autoplay"></td>
+<td width="25%"><img src=".github/assets/meetube/screens/youtube_mode.jpg" alt="YouTube mode"></td>
+<td width="50%">
+
+### Liquid glass, or YouTube mode
+Frosted glass on the tab bar, the player and Shorts, lit by a glow that follows your tab. Videos on Home start playing as you scroll. Prefer the familiar look? **YouTube mode** docks a flat bar at the bottom and puts Search up top.
+
+</td>
+</tr>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/screens/compact_player.jpg" alt="Compact watch page"></td>
+<td width="25%"><img src=".github/assets/meetube/screens/most_replayed.jpg" alt="Most replayed graph"></td>
+<td width="50%">
+
+### A player that shows more
+The compact watch page puts the actions beside Subscribe and the top comments right under the video. A **Most replayed** graph rises over the seek bar, and seeking shows the real frame.
+
+</td>
+</tr>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/lyrics.jpg" alt="Synced lyrics"></td>
+<td width="25%"><img src=".github/assets/meetube/screens/equalizer.jpg" alt="Equalizer in the player"></td>
+<td width="50%">
+
+### Synced lyrics and an equalizer
+Music videos get live, line-by-line lyrics from the provider you pick. The **equalizer** sits in the player menu, with presets or your own bands applied live, original audio and volume up to 200%.
+
+</td>
+</tr>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/screens/channel.jpg" alt="A channel page"></td>
+<td width="25%"><img src=".github/assets/meetube/screens/posts.jpg" alt="Community posts"></td>
+<td width="50%">
+
+### Channels, posts and live chat
+Channel pages with the banner, Subscribe and every tab. Like and reply to **community posts**. On a live stream, **live chat** sits under the video, or beside it in fullscreen, and you can chat as any of your accounts.
+
+</td>
+</tr>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/screens/search.jpg" alt="Search with filters"></td>
+<td width="25%"><img src=".github/assets/meetube/screens/subscriptions.jpg" alt="Subscriptions"></td>
+<td width="50%">
+
+### Search and Subscriptions
+YouTube's one-tap chips for Videos, Shorts, Live and Recently uploaded, plus the full filter dialog. Your channels in a row on top of Subscriptions.
+
+</td>
+</tr>
+<tr>
+<td width="25%"><img src=".github/assets/meetube/screens/you.jpg" alt="The You page with Downloads"></td>
+<td colspan="2">
+
+### Downloads in 4K, smart and automatic
+Save videos up to **4K** in any folder you pick. **Smart downloads** remember your quality, so one tap saves. Turn on **auto download** and new uploads from the channels and playlists you choose download on their own.
+
+</td>
+</tr>
+</table>
 
 ## Features
 
