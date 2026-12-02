@@ -10,6 +10,7 @@ Every MeeTube release, newest first.<br>
 
 | Version | Released | Highlights |
 | :-- | :-- | :-- |
+| [**1.1.0** Pani](#110-pani) | 2026-12-02 | The new Pani logo everywhere; MeeTune is now PaniTune |
 | [**1.0.0** Pani](#100-pani) | 2026-12-02 | PaniTube launch |
 | [**3.6.8** Siuu](#368-siuu) | 2026-12-01 | Your buttons |
 | [**3.6.5** Vega](#365-vega) | 2026-11-30 | Ask |
@@ -56,6 +57,12 @@ Every MeeTube release, newest first.<br>
 | [**1.5.0**](#150) | 2026-10-07 | Shorts |
 | [**1.0.0**](#100) | 2026-10-07 | Floating Glass |
 
+
+## 1.1.0 Pani
+
+- **The new Pani logo, everywhere:** the real YouTube logo is gone; the liquid-glass Pani logo is now the launcher icon (all densities, adaptive and themed), the in-app mark, the notification icon, the TV banner and the README.
+- **PaniTune:** MeeTune is now PaniTune, with its own music-note logo in the same liquid-glass style — header, home hint, widget, shortcut and Android Auto.
+- **PaniTube everywhere:** every remaining MeeTube string, in every language, now says PaniTube.
 
 ## 1.0.0 Pani
 

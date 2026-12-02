@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- MEETUBE(app icon): the default launcher icon, YouTube (real YouTube icon):
-     solid red background + red play-button foreground with a white triangle,
-     and the matching YouTube monochrome layer. Overrides @mipmap/app_icon
-     for stmobile. -->
+<!-- PANITUBE(app icon): the default launcher icon - the new PaniTube logo, the red
+     liquid-glass tile with the play button (uploaded reference image) on the black
+     background, with the matching monochrome layer. -->
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-    <background android:drawable="@drawable/icon_bg_yt" />
+    <background android:drawable="@drawable/icon_bg_black" />
     <foreground android:drawable="@drawable/ic_launcher_default" />
     <monochrome android:drawable="@drawable/ic_launcher_monochrome_yt" />
 </adaptive-icon>

@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- MEETUBE: themed-icon (Android 13+) mark for the default icon only - the
-     YouTube play button (red rounded rectangle) with the white play triangle
-     cut out. Used only by app_icon.xml; the other icons keep the shared
-     ic_launcher_monochrome (heart). Geometry mirrors tools/render_icon.py. -->
+<!-- PANITUBE: themed-icon (Android 13+) mark for the default icon - the glass tile with the play triangle cut out, the new PaniTube logo silhouette. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
@@ -11,5 +8,5 @@
     <path
         android:fillColor="#FFFFFF"
         android:fillType="evenOdd"
-        android:pathData="M31,30H77Q87,30 87,40V68Q87,78 77,78H31Q21,78 21,68V40Q21,30 31,30ZM47,45.5L47,62.5Q47,64 48.31,63.27L63.69,54.73Q65,54 63.69,53.27L48.31,44.73Q47,44 47,45.5Z" />
+        android:pathData="M35,23H73Q85,23 85,35V73Q85,85 73,85H35Q23,85 23,73V35Q23,23 35,23ZM47,46.23L47,61.77Q47,63.27 48.33,62.57L63.17,54.7Q64.5,54 63.17,53.3L48.33,45.43Q47,44.73 47,46.23Z" />
 </vector>

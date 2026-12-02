@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Monochrome white small icon for the background-playback media notification.
-     Notification small icons must be white-on-transparent; a simple play glyph. -->
+<!-- PANITUBE: monochrome white small icon for the background-playback media notification - the app logo's tile with the play triangle cut out. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
@@ -8,5 +7,6 @@
     android:viewportHeight="24">
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M8,5v14l11,-7z" />
+        android:fillType="evenOdd"
+        android:pathData="M6,3H18Q21,3 21,6V18Q21,21 18,21H6Q3,21 3,18V6Q3,3 6,3ZM8.85,9.43L8.85,14.58Q8.85,15.53 9.68,15.07L14.32,12.46Q15.15,12 14.32,11.54L9.68,8.94Q8.85,8.48 8.85,9.43Z" />
 </vector>

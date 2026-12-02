@@ -308,7 +308,7 @@ public final class CarMediaService extends MediaLibraryService {
             style.putBoolean("android.media.browse.CONTENT_STYLE_SUPPORTED", true);
             style.putInt("android.media.browse.CONTENT_STYLE_BROWSABLE_HINT", 2); // grid
             style.putInt("android.media.browse.CONTENT_STYLE_PLAYABLE_HINT", 1); // list
-            return Futures.immediateFuture(LibraryResult.ofItem(folder(ROOT, "MeeTune"),
+            return Futures.immediateFuture(LibraryResult.ofItem(folder(ROOT, "PaniTune"),
                     new LibraryParams.Builder().setExtras(style).build()));
         }
 

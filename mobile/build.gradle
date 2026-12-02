@@ -331,10 +331,10 @@ android {
             // (10000 + GitHub run number) so every build has a higher versionCode
             // than the last, with the SAME signing key — Android then updates the
             // installed app in place instead of demanding an uninstall.
-            versionCode project.findProperty('panitubeVersionCode') ? (project.findProperty('panitubeVersionCode') as int) : 10000
+            versionCode project.findProperty('panitubeVersionCode') ? (project.findProperty('panitubeVersionCode') as int) : 10100
             // Telegram betas (tools/telegram_beta.py) pass -PbetaVersion=3.6.5.N: same versionCode,
             // so a beta installs over the release and the next release updates it.
-            versionName project.findProperty('betaVersion') ? "${project.betaVersion} Beta" : "1.0.0 Pani"
+            versionName project.findProperty('betaVersion') ? "${project.betaVersion} Beta" : "1.1.0 Pani"
         }
     }
 }

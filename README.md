@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/panitube/logo.png" width="220" alt="PaniTube logo — YouTube's red play button"></p>
+<p align="center"><img src=".github/assets/panitube/logo.png" width="220" alt="PaniTube logo — the red liquid-glass play button"></p>
 
 <h1 align="center">PaniTube</h1>
 
@@ -34,7 +34,7 @@ Watch YouTube videos and YouTube Music in one app: no ads, no interruptions, syn
 <td width="25%"><img src=".github/assets/panitube/screens/meetune_player.jpg" alt="PaniTube's music player with synced lyrics"></td>
 <td width="50%">
 
-### PaniTube Music, your music side (beta)
+### PaniTune, your music side (beta)
 One app for YouTube videos **and** YouTube Music. Tap the logo on Home and PaniTube turns into a music app; tap it again to go back.
 
 - 🎤 **AI Karaoke (beta):** removes the vocals from any song right on your phone, so you can sing along. Nothing is uploaded.
@@ -42,7 +42,7 @@ One app for YouTube videos **and** YouTube Music. Tap the logo on Home and PaniT
 - **Your music:** YouTube Music's Home, Explore, Library and Search, with albums, artists, playlists, moods and your liked songs.
 - **A real music player:** synced lyrics, a moving cover, the song's format on a glass pill, and a radio that keeps the songs coming.
 - **Sound that surrounds you:** spatial sound, headphone correction, Dolby, and crossfade between songs.
-- 🚗 **Android Auto:** PaniTube Music in your car with Home, Made for you, Recents and Library, voice search and lyrics.
+- 🚗 **Android Auto:** PaniTune in your car with Home, Made for you, Recents and Library, voice search and lyrics.
 
 </td>
 </tr>
